@@ -1,5 +1,11 @@
 # THE WORLD TODAY — Sunday 29 November 2026
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/DavidQlla06/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/DavidQlla06/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
+Entry for the [make.fun news-image-20261129](https://make.fun/bounty/news-image-20261129) competition: one image summing up the world's news of Sunday 29 November 2026.
+
 A one-page newspaper front page summing up 29 November 2026's world
 news in a single 1024×1024 image, built for the make.fun daily
 news-image bounty.
